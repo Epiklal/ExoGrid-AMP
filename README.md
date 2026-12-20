@@ -5,8 +5,8 @@ Template for running an [ExoGrid Industry](https://exogridindustry.com/) dedicat
 ## Adding the template to AMP
 
 1. In AMP, open **Configuration → Instance Deployment**.
-2. Under **Configuration Repositories**, add `Epiklal/ExoGrid-AMP:main` and save.
-3. Click **Fetch latest** on the same page (or restart AMP).
+2. Under **Instance Management → Configuration Repositories**, add `Epiklal/ExoGrid-AMP:main`.
+3. Click **Fetch Latest**, or restart AMP.
 4. Create a new instance and pick **ExoGrid Industry** from the list.
 
 AMP then downloads the server and starts it. The server is ready when the instance shows "Running".
@@ -41,8 +41,8 @@ AMP 2.8.0.12 on Debian 13 and on Windows 11 Pro.
 Vorlage für einen ExoGrid-Industry-Server in AMP (Windows und Linux).
 
 1. In AMP **Configuration → Instance Deployment** öffnen.
-2. Unter **Configuration Repositories** `Epiklal/ExoGrid-AMP:main` eintragen und speichern.
-3. Auf derselben Seite **Fetch latest** klicken (oder AMP neu starten).
+2. Unter **Instance Management → Configuration Repositories** `Epiklal/ExoGrid-AMP:main` eintragen.
+3. **Fetch Latest** klicken oder AMP neu starten.
 4. Neue Instanz anlegen und **ExoGrid Industry** auswählen.
 
 Für Spieler aus dem Internet Port 25600/TCP im Router freigeben. Name, Spielerzahl und die Einstellungen für eine neue Welt stehen in der Instanz unter **Configuration → ExoGrid Industry**.

@@ -17,6 +17,7 @@ AMP then downloads the server and starts it. The server is ready when the instan
 |-------|----------|-----|
 | 25600 | TCP      | Game. Forward this one if players join from the internet. |
 | 25601 | UDP      | LAN discovery (fixed, only in the local network) |
+| 25602 | TCP      | Server cluster, only if several servers run one world together (`verbund.txt`). Game port + 2 unless `verbund.txt` sets another port. |
 
 Players join with your IP address, or `address:port` if you changed the port.
 

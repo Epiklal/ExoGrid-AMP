@@ -2,6 +2,8 @@
 
 Template for running an [ExoGrid Industry](https://exogridindustry.com/) dedicated server with [AMP by CubeCoders](https://cubecoders.com/AMP). It uses AMP's Generic module and works on Windows and Linux (x86-64). The server files are downloaded from exogridindustry.com, no account needed.
 
+![Six players at a small outpost with a house, machines and a field](docs/multiplayer.jpg)
+
 ## Adding the template to AMP
 
 1. In AMP, open **Configuration → Instance Deployment**.
